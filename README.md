@@ -10,9 +10,9 @@
 ![MLflow](https://img.shields.io/badge/MLflow%20%2F%20Langfuse-Tracing-0194E2?style=flat-square)
 ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-[![Vercel Live Demo](https://img.shields.io/badge/Vercel-Live%20Demo-000000?style=flat-square&logo=vercel&logoColor=white)](https://groundedrag.vercel.app)
+[![Vercel Live Demo](https://img.shields.io/badge/Vercel-Live%20Demo-000000?style=flat-square&logo=vercel&logoColor=white)](https://groundedrag-nu.vercel.app)
 
-> **Live demo:** https://groundedrag.vercel.app — ask a question twice and watch `LLM MISS • 840ms` flip to `CACHE HIT • 14ms • $0.00`. Try the prompt-injection and PII buttons in the Guardrails Playground.
+> **Live demo:** https://groundedrag-nu.vercel.app — ask a question twice and watch `LLM MISS • 840ms` flip to `CACHE HIT • 14ms • $0.00`. Try the prompt-injection and PII buttons in the Guardrails Playground.
 
 ![GroundedRAG demo — dark chat with cache badges, citations and LLMOps dashboard](frontend/public/demo-placeholder.png)
 
