@@ -1,0 +1,1 @@
+{"chunk_size": 420, "chunk_overlap": 60, "semantic_breakpoint_percentile": 85, "dense_model": "text-embedding-3-small (or local MiniLM fallback)", "sparse_model": "BM25/Qdrant sparse vectors", "rrf_k": 60, "version": "v1.2"}
