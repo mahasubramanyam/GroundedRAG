@@ -1,0 +1,8 @@
+[
+  {"question": "How many annual leave days do full-time employees get?", "expected_source": "hr-leave-policy.md", "expected_keywords": ["25"], "department": "People Ops"},
+  {"question": "What is required for MFA and password rotation?", "expected_source": "security-policy.md", "expected_keywords": ["multi-factor", "90 days"], "department": "Security"},
+  {"question": "What is the Redis semantic cache similarity threshold?", "expected_source": "engineering-handbook.md", "expected_keywords": ["0.92"], "department": "Engineering"},
+  {"question": "How much does Starter cost per user per month?", "expected_source": "pricing-faq.md", "expected_keywords": ["$29"], "department": "Sales"},
+  {"question": "How long is customer data retained after account closure?", "expected_source": "security-policy.md", "expected_keywords": ["24 months"], "department": "Security"},
+  {"question": "How many sick days are employees given per year?", "expected_source": "hr-leave-policy.md", "expected_keywords": ["12"], "department": "People Ops"}
+]
