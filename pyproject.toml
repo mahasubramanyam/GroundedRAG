@@ -1,0 +1,14 @@
+[build-system]
+requires = ["setuptools>=69"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "groundedrag"
+version = "1.0.0"
+description = "Enterprise RAG & Agentic Assistant with zero-hallucination guardrails, semantic caching and LLM-as-a-Judge evals"
+requires-python = ">=3.11"
+dependencies = ["fastapi>=0.110","uvicorn>=0.29","pydantic>=2.6","httpx>=0.27","pytest>=8.0"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
